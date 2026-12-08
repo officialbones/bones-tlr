@@ -32,10 +32,12 @@ import (
 	"time"
 )
 
+// BONES'S TLR: updates come from my own repo, so an upstream release never
+// replaces this build. While the repo is private the check fails harmlessly.
 const (
-	githubOwner         = "Thinline-Dynamic-Solutions"
-	githubRepo          = "ThinLineRadio"
-	githubAPIURL        = "https://api.github.com/repos/Thinline-Dynamic-Solutions/ThinLineRadio/releases/latest"
+	githubOwner         = "officialbones"
+	githubRepo          = "bones-tlr"
+	githubAPIURL        = "https://api.github.com/repos/officialbones/bones-tlr/releases/latest"
 	updateCheckInterval = 30 * time.Minute
 	updateCheckDelay    = 30 * time.Second // Wait after startup before first check
 )
