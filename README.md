@@ -1,3 +1,11 @@
+# BONES'S TLR
+
+My own build of [ThinLine Radio](https://github.com/Thinline-Dynamic-Solutions/ThinLineRadio). On top of upstream it has incident grouping, posting incidents to Facebook pages, and OpenStreetMap for every map.
+
+Everything below is the upstream README.
+
+---
+
 ![ThinLine Radio](./docs/images/logo-banner.png?raw=true)
 
 > **Credit**: ThinLine Radio is built on the foundation of [Rdio Scanner](https://github.com/chuot/rdio-scanner) by [Chrystian Huot](https://github.com/chuot). The core scanner functionality, database schema, delayed audio system, alert sounds, and API compatibility are based on the original Rdio Scanner project.
